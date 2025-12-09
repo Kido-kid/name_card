@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Akshay Name Card</title>
+        <link rel="icon" type="x-icon" href="images/favicon.ico">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="Styles/font.css">
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: Arial, sans-serif;
+                color: #fff; 
+            }
+
+            body {
+                display: flex;
+                position: static;
+                background-color: rgb(5, 2, 15);
+                margin: 0;
+                height: 100vh;
+                padding: 20px;
+                align-items: center;
+                justify-content: center;
+               
+            }
+            .card {
+                background-color: #1e1e1e;
+                position: relative;
+                color: #fff;
+                padding: 30px;
+                border-radius: 12px;
+                box-shadow: 0 0 20px rgba(179, 167, 167, 0.2);
+                width:40%;
+                text-align: center;
+                border: 1px solid aliceblue;
+
+            }
+             .horizontal{
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                gap:20%; 
+                
+            }
+            .text-block {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .contact{
+                text-decoration: underline;
+                text-underline-offset: 5px;
+
+                
+
+                position: relative;
+                
+            }
+
+            #main_heading{
+                position: relative;
+                color:  #00d4ff;
+                font-size: 25px;
+            }
+            .image{
+                position: relative;
+                
+                left: 5%;
+                bottom: 0;    
+            }
+            img{
+                border-radius: 20px;
+            }
+           
+
+            
+
+        </style>
+
+    </head>
+    <body>
+        
+        <div class="card">
+            <div class="horizontal">
+                <div class="image">
+                    <img src="images/Akshay_hi.png" height="auto" width="80px"  alt="Akshay" title="Akshay saying ' Hi ' " aria-label="Akshay saying ' Hi '">
+                </div>
+                <div class="text_block">
+                    <div id="main_heading" class="poppins-semibold" style="font-size: 25px;">Akshay C</div>
+                    <div>Trainee in Front End Web Development</div>
+                    <hr style="border: none; border-top: 2px dotted #ccc; margin-top: 5px; margin-bottom: 5px;">
+
+                     <div class="description" style="font-family: 'Courier New', Courier, monospace; font-size: 14px; font-style: bold; margin-top: 2px;color: #00d4ff">
+                            Passionate full‑stack developer with a strong focus on clean UI, accessibility, and scalable apps.
+                    </div>
+
+                </div>
+            </div>
+            <hr style="margin-top: 5px; margin-bottom: 8px;">
+            <div class="contact">Contact Details</div>
+            <div class="details" style="justify-content: first baseline;  column-gap: 10px; margin-top: 20px;">
+                <div class="poppins-medium">Phone Number : 6235843762</div>
+                <div class="poppins-medium">Email : <a style="text-decoration:none; color:rgb(150, 77, 77)" href="mailto:akshayc2001kylm@gmail.com">akshayc2001kylm@gmail.com</a><br></div>
+                <div class="poppins-medium">Linkedin  : <a style="text-decoration:none; color:rgb(150, 77, 77)" href="https://linkedin.com/in/akshayc01" target="_blank" rel="noopener">linkedin.com/in/akshayc01</a></div>
+            </div> 
+
+            </div>
+        
+        </div>
+
+    </body>
+</html>
